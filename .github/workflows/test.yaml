@@ -4,11 +4,10 @@ on:
   push:
     branches:
       - main
-  # We ignore the dangerous-triggers warning because forked PRs
-  # require repo secrets to run some of the defined checks,
-  # and we protect against malicious actors by requiring approval
-  # for all external contributors before workflows will run.
-  pull_request_target: # zizmor: ignore[dangerous-triggers]
+  # Fork PRs get no secrets or OIDC token, so this job fails for them.
+  # Push the fork's commits to a branch in this repo to run the tests.
+  # Do not skip the job for forks: a skipped job passes the required check.
+  pull_request:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.head_ref || github.ref }}
