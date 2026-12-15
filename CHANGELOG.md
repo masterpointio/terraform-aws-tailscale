@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.2](https://github.com/masterpointio/terraform-aws-tailscale/compare/v3.0.1...v3.0.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* **ci:** run lint and tf-test on pull_request ([#116](https://github.com/masterpointio/terraform-aws-tailscale/issues/116)) ([127ae05](https://github.com/masterpointio/terraform-aws-tailscale/commit/127ae050c1e4e06d41c48645cc8013b16cac6bbb))
+
 ## [3.0.1](https://github.com/masterpointio/terraform-aws-tailscale/compare/v3.0.0...v3.0.1) (2026-10-31)
 
 
