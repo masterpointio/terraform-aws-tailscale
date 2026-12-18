@@ -21,7 +21,7 @@ lint:
     - terrascan
   enabled:
     - renovate@45.6.5
-    - tofu@1.13.11
+    - tofu@1.13.12
     - terraform@1.1.0
     - actionlint@1.7.12
     - checkov@3.4.12
