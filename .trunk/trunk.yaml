@@ -2,17 +2,17 @@
 # To learn more about the format of this file, see https://docs.trunk.io/reference/trunk-yaml
 version: 0.1
 cli:
-  version: 1.29.0
+  version: 1.31.0
 # Trunk provides extensibility via plugins. (https://docs.trunk.io/plugins)
 plugins:
   sources:
     - id: trunk
-      ref: v1.11.0
+      ref: v1.12.0
       uri: https://github.com/trunk-io/plugins
 # Many linters and tools depend on runtimes - configure them here. (https://docs.trunk.io/runtimes)
 runtimes:
   enabled:
-    - node@22.16.0
+    - node@22.18.0
     - python@3.14.4
 # This is the section where you manage your linters. (https://docs.trunk.io/check/configuration)
 lint:
@@ -20,19 +20,19 @@ lint:
     # Incompatible with some Terraform features: https://github.com/tenable/terrascan/issues/1331
     - terrascan
   enabled:
-    - renovate@45.6.5
-    - tofu@1.13.11
+    - renovate@45.61.0
+    - tofu@1.13.14
     - terraform@1.1.0
-    - actionlint@1.7.12
-    - checkov@3.4.12
+    - actionlint@1.17.1
+    - checkov@3.4.20
     - git-diff-check
     - markdownlint@0.50.1
-    - prettier@3.10.1
+    - prettier@3.10.3
     - tflint@0.66.0
-    - trivy@0.76.2
-    - trufflehog@3.100.1
+    - trivy@0.77.0
+    - trufflehog@3.101.0
     - yamllint@1.38.0
-    - zizmor@1.33.1
+    - zizmor@1.34.0
   definitions:
     - name: zizmor
       environment:
